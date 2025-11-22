@@ -15,7 +15,7 @@ This project showcases my skills, projects, and contact information.
 
 ### 1. Clone the Repository
 
-git clone https://github.com/sanskritirrai/portfolio-website.git
+git clone https://github.com/sanskritirrai/portfolio.git
 
 ### 2. Open the project
 
